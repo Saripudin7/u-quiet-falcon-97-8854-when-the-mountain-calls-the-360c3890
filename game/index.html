@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>WHEN THE MOUNTAIN CALLS</h1>
+    <div class="sub">an ASCII roguelike &middot; nine regions &middot; one @ &middot; one way home</div>
+  </header>
+
+  <div id="banner" style="display:none"></div>
+
+  <main>
+    <div class="left-col">
+    <div id="map-wrap">
+      <canvas id="map" width="832" height="396"></canvas>
+
+      <div id="title-screen" class="overlay" style="display:none">
+        <div class="panel">
+          <h2>WHEN THE MOUNTAIN CALLS</h2>
+          <p class="tag">Nine regions of rock, ice and storm stand between you and the top.</p>
+          <p id="title-quest"></p>
+          <p id="title-goal"></p>
+          <p id="title-seed"></p>
+          <p class="press">Press ENTER to begin the climb</p>
+          <p class="legend">@ you &nbsp; g goat &nbsp; w wolf &nbsp; c crow &nbsp; t troll &nbsp; B beast &nbsp; $ gear &nbsp; ? clue &nbsp; ! shrine &nbsp; O objective &nbsp; % trail food &nbsp; &gt; up &nbsp; &lt; down</p>
+        </div>
+      </div>
+
+      <div id="encounter" class="overlay-box" style="display:none">
+        <h3>ENCOUNTER</h3>
+        <p id="enc-beast"></p>
+        <p id="enc-where"></p>
+        <ol id="enc-choices"></ol>
+        <p class="hint">Press 1–5 to choose. A strike is strongest where the beast is cornered.</p>
+      </div>
+
+      <div id="end-screen" class="overlay" style="display:none">
+        <div class="panel">
+          <h2 id="end-title"></h2>
+          <p id="end-outcome"></p>
+          <p id="end-rank"></p>
+          <p id="end-stats"></p>
+          <p id="end-hint"></p>
+        </div>
+      </div>
+    </div>
+      <div id="keys">Move: arrows / WASD / hjkl &nbsp;&middot;&nbsp; Encounter: 1–5 &nbsp;&middot;&nbsp; E: eat a ration (+8 HP) &nbsp;&middot;&nbsp; Enter: begin &nbsp;&middot;&nbsp; N: new climb &nbsp;&middot;&nbsp; Click a neighbour tile to step</div>
+      <div id="credits">Credits: an original ASCII roguelike — design, code and writing by Saripudin for make.fun. All art is original ASCII drawn in code; no external assets, no itch.io packs, no network requests.</div>
+    </div>
+
+    <aside id="side">
+      <section>
+        <h3 id="seed-line">SEED —</h3>
+        <div id="region-line">REGION —</div>
+        <div id="region-blurb"></div>
+      </section>
+      <section>
+        <h3 id="quest-title">QUEST —</h3>
+        <div id="quest-goal"></div>
+      </section>
+      <section>
+        <h3>CLUE</h3>
+        <div id="clue-line"></div>
+      </section>
+      <section>
+        <h3>GEAR</h3>
+        <div id="gear-line"></div>
+        <div id="weapon-line"></div>
+      </section>
+      <section>
+        <h3>YOU</h3>
+        <div id="hp-line"></div>
+        <div id="score-line"></div>
+      </section>
+      <section>
+        <h3>LOG</h3>
+        <div id="log"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    When the Mountain Calls — an original ASCII roguelike. All art is original ASCII drawn in code; no external assets, no network requests.
+    Credits: design, code and writing by Saripudin for the make.fun bounty “When the Mountain Calls: The ASCII Roguelike”. No itch.io asset packs are used.
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
